@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         Medicare — "Aurora Glass" design tokens
+         LIGHT theme values. Dark overrides live in values-night.
+         ============================================================ -->
+
+    <!-- Brand accent (teal/aqua family) -->
+    <color name="teal_50">#f0fdfa</color>
+    <color name="teal_100">#ccfbf1</color>
+    <color name="teal_500">#14b8a6</color>
+    <color name="teal_600">#0d9488</color>
+    <color name="teal_700">#0f766e</color>
+    <color name="teal_800">#115e59</color>
+
+    <!-- Luminous secondary for gradients -->
+    <color name="aqua">#22d3ee</color>
+    <color name="violet">#8b5cf6</color>
+    <color name="violet_deep">#6366f1</color>
+
+    <!-- Neutral scale (kept names for compatibility) -->
+    <color name="navy_50">#f8fafc</color>
+    <color name="navy_100">#eef2f9</color>
+    <color name="navy_200">#e3e9f2</color>
+    <color name="navy_300">#cbd5e1</color>
+    <color name="navy_400">#94a3b8</color>
+    <color name="navy_500">#64748b</color>
+    <color name="navy_600">#475569</color>
+    <color name="navy_700">#334155</color>
+    <color name="navy_800">#1e293b</color>
+    <color name="navy_900">#0f172a</color>
+
+    <!-- Semantic (with translucent tints for pills) -->
+    <color name="success">#059669</color>
+    <color name="success_bg">#d1fae5</color>
+    <color name="warning">#d97706</color>
+    <color name="warning_bg">#fef3c7</color>
+    <color name="danger">#e11d48</color>
+    <color name="danger_bg">#ffe4e6</color>
+    <color name="info">#0284c7</color>
+    <color name="info_bg">#e0f2fe</color>
+
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Base surfaces (light) -->
+    <color name="app_bg">#eef2f9</color>
+    <color name="surface">#ffffff</color>
+    <color name="on_surface">#0f1b2d</color>
+    <color name="on_surface_muted">#5b6b82</color>
+    <color name="divider">#e3e9f2</color>
+
+    <!-- Glass layers (light): frosted translucent panels over the gradient -->
+    <color name="glass_card">#c7ffffff</color>
+    <color name="glass_card_strong">#e6ffffff</color>
+    <color name="glass_stroke">#330f172a</color>
+    <color name="glass_nav">#d9ffffff</color>
+    <color name="glass_input">#99ffffff</color>
+    <color name="glass_highlight">#40ffffff</color>
+    <color name="scrim">#550f172a</color>
+
+    <!-- Gradient window background stops (light) -->
+    <color name="grad_bg_1">#eaf1fb</color>
+    <color name="grad_bg_2">#f5f8fd</color>
+    <color name="grad_bg_3">#e7f6f4</color>
+
+    <!-- Ambient accent orbs behind the glass (light) -->
+    <color name="orb_a">#332dd3ee</color>
+    <color name="orb_b">#2b8b5cf6</color>
+    <color name="orb_c">#2614b8a6</color>
+</resources>

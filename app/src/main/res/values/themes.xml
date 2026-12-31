@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ================= Base theme ================= -->
+    <style name="Theme.Medicare" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/teal_600</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/teal_100</item>
+        <item name="colorOnPrimaryContainer">@color/teal_800</item>
+        <item name="colorSecondary">@color/violet_deep</item>
+        <item name="colorSecondaryContainer">@color/teal_100</item>
+
+        <item name="android:colorBackground">@color/app_bg</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/navy_100</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_muted</item>
+        <item name="colorOutline">@color/divider</item>
+
+        <!-- Aurora gradient window background = the ambient layer under all glass -->
+        <item name="android:windowBackground">@drawable/bg_app_gradient</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+
+        <!-- Global text + component defaults -->
+        <item name="android:textViewStyle">@style/Text.Body</item>
+        <item name="materialCardViewStyle">@style/Card.Glass</item>
+        <item name="bottomNavigationStyle">@style/Widget.Medicare.BottomNav</item>
+        <item name="materialButtonStyle">@style/Button.Medicare.Primary</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Medicare.Activity</item>
+    </style>
+
+    <style name="Theme.Medicare.Splash" parent="Theme.Medicare">
+        <item name="android:windowBackground">@drawable/bg_hero</item>
+        <item name="android:statusBarColor">@color/teal_700</item>
+        <item name="android:navigationBarColor">@color/teal_700</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <!-- ================= Typography ================= -->
+    <style name="Text.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Text.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:letterSpacing">0.005</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Text.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:letterSpacing">0.008</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+    <style name="Text.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/on_surface_muted</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    <style name="Text.Overline" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textColor">@color/on_surface_muted</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ================= Glass card ================= -->
+    <style name="Card.Glass" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">@dimen/radius_md</item>
+        <item name="cardBackgroundColor">@color/glass_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="strokeWidth">@dimen/stroke_glass</item>
+    </style>
+    <style name="Card.Section" parent="Card.Glass">
+        <item name="android:foreground">@drawable/ripple_glass</item>
+    </style>
+    <style name="Card.Section.Asym" parent="Card.Glass">
+        <item name="cardCornerRadius">@dimen/radius_asym_tl</item>
+    </style>
+
+    <!-- ================= Buttons ================= -->
+    <style name="Button.Medicare.Primary" parent="Widget.Material3.Button">
+        <item name="android:textAppearance">@style/Text.Title</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="cornerRadius">@dimen/radius_xl</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="elevation">2dp</item>
+    </style>
+    <style name="Button.Medicare.Ghost" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/teal_600</item>
+        <item name="android:textAppearance">@style/Text.Title</item>
+        <item name="cornerRadius">@dimen/radius_xl</item>
+    </style>
+    <style name="Button.Medicare.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="cornerRadius">@dimen/radius_xl</item>
+        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="backgroundTint">@color/glass_card</item>
+    </style>
+
+    <!-- ================= Bottom navigation ================= -->
+    <style name="Widget.Medicare.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="itemBackground">@android:color/transparent</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+        <item name="itemActiveIndicatorStyle">@style/Nav.ActiveIndicator</item>
+        <item name="labelVisibilityMode">selected</item>
+        <item name="itemTextAppearanceActive">@style/Text.Title</item>
+        <item name="itemTextAppearanceInactive">@style/Text.Caption</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Nav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/teal_100</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">34dp</item>
+        <item name="marginHorizontal">2dp</item>
+        <item name="shapeAppearance">@style/Shape.Pill</item>
+    </style>
+    <style name="Shape.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Shape.Fab" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">10dp</item>
+        <item name="cornerSizeBottomRight">28dp</item>
+        <item name="cornerSizeBottomLeft">10dp</item>
+    </style>
+
+    <!-- ================= Text input ================= -->
+    <style name="Widget.Medicare.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundMode">filled</item>
+        <item name="boxBackgroundColor">@color/glass_input</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_sm</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_sm</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_sm</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_sm</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeColor">@color/teal_600</item>
+        <item name="hintTextColor">@color/teal_600</item>
+    </style>
+    <style name="Widget.Medicare.TextInput.Dropdown" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundMode">filled</item>
+        <item name="boxBackgroundColor">@color/glass_input</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_sm</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_sm</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_sm</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_sm</item>
+        <item name="boxStrokeColor">@color/teal_600</item>
+        <item name="hintTextColor">@color/teal_600</item>
+    </style>
+
+    <!-- ================= Toolbar ================= -->
+    <style name="Widget.Medicare.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/Text.Title</item>
+        <item name="titleTextColor">@color/on_surface</item>
+        <item name="navigationIconTint">@color/on_surface</item>
+    </style>
+</resources>

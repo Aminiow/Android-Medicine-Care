@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+app/build/
+.cxx/
+
+# Android Studio / IntelliJ / VS Code
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (machine-specific SDK path)
+local.properties
+
+# Signing — DO NOT commit private keystores
+keystore/
+*.keystore
+*.jks
+signing.properties
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+
+# Built APKs are published on GitHub Releases, not committed
+builds/

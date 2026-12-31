@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sculpted FAB surface. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners
+        android:topLeftRadius="@dimen/radius_lg"
+        android:topRightRadius="@dimen/radius_sm"
+        android:bottomRightRadius="@dimen/radius_lg"
+        android:bottomLeftRadius="@dimen/radius_sm" />
+    <gradient android:type="linear" android:angle="135"
+        android:startColor="@color/teal_500" android:endColor="@color/violet_deep" />
+</shape>

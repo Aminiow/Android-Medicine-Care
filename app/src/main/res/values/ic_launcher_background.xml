@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback / themed-icon base tint = brand Care Teal -->
+    <color name="ic_launcher_background">#0E9F8F</color>
+</resources>

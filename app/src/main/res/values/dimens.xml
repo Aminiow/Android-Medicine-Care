@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale (4dp base) -->
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_3">12dp</dimen>
+    <dimen name="space_4">16dp</dimen>
+    <dimen name="space_5">20dp</dimen>
+    <dimen name="space_6">24dp</dimen>
+    <dimen name="space_8">32dp</dimen>
+
+    <!-- Shape language: asymmetric radii (larger outer, cut inner) -->
+    <dimen name="radius_sm">12dp</dimen>
+    <dimen name="radius_md">20dp</dimen>
+    <dimen name="radius_lg">28dp</dimen>
+    <dimen name="radius_xl">36dp</dimen>
+    <dimen name="radius_asym_tl">28dp</dimen>
+    <dimen name="radius_asym_br">8dp</dimen>
+    <dimen name="stroke_glass">1dp</dimen>
+    <dimen name="stroke_accent">1.5dp</dimen>
+
+    <!-- Component sizes -->
+    <dimen name="nav_height">68dp</dimen>
+    <dimen name="nav_margin">16dp</dimen>
+    <dimen name="avatar_md">48dp</dimen>
+    <dimen name="touch_min">48dp</dimen>
+    <dimen name="card_elevation">0dp</dimen>
+</resources>

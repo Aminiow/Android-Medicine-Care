@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Asymmetric rounded card: large top-left, cut bottom-right — the signature shape. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners
+        android:topLeftRadius="@dimen/radius_asym_tl"
+        android:topRightRadius="@dimen/radius_md"
+        android:bottomRightRadius="@dimen/radius_asym_br"
+        android:bottomLeftRadius="@dimen/radius_md" />
+    <solid android:color="@color/glass_card" />
+    <stroke android:width="@dimen/stroke_glass" android:color="@color/glass_stroke" />
+</shape>

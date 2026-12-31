@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- White brand mark for dark/hero surfaces (splash) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M156,246 L156,186 A100,100 0 0 1 356,186 L356,246 Z" />
+    <path
+        android:fillColor="#C7FFFFFF"
+        android:pathData="M156,266 L156,326 A100,100 0 0 0 356,326 L356,266 Z" />
+    <path
+        android:strokeColor="#FF6B5B"
+        android:strokeWidth="22"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M176,256 L208,256 L226,224 L250,288 L272,224 L292,256 L336,256" />
+</vector>

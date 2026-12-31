@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="360" viewBox="0 0 1240 360" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="capTopD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2BD3C2"/><stop offset="1" stop-color="#16B8A8"/>
+    </linearGradient>
+    <linearGradient id="capBottomD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E9F8F"/><stop offset="1" stop-color="#0B7368"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(40,40) scale(0.546875)">
+    <path d="M156,246 L156,186 A100,100 0 0 1 356,186 L356,246 Z" fill="url(#capTopD)"/>
+    <path d="M156,266 L156,326 A100,100 0 0 0 356,326 L356,266 Z" fill="url(#capBottomD)"/>
+    <path d="M176,256 L208,256 L226,224 L250,288 L272,224 L292,256 L336,256"
+          fill="none" stroke="#FF8676" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="372" y="205" font-size="132" font-weight="600" letter-spacing="-2" fill="#FFFFFF">Medicare</text>
+  <text x="378" y="262" font-size="34" font-weight="500" letter-spacing="7" fill="#2BD3C2">MEDICINE, ON YOUR TERMS</text>
+</svg>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medicare</string>
+    <string name="splash_tagline">Your medicine, on your terms</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_medicines">Medicines</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_more">More</string>
+
+    <!-- Common -->
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_taken">Taken</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_open">Open</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Select a profile to continue</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_sign_in">Sign in</string>
+
+    <!-- Sections -->
+    <string name="section_dashboard">Dashboard</string>
+    <string name="section_today">Today</string>
+    <string name="section_history">History</string>
+    <string name="section_statistics">Statistics</string>
+    <string name="section_medicines">Medicines</string>
+    <string name="section_schedules">Schedules</string>
+    <string name="section_inventory">Inventory</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="section_settings">Settings</string>
+    <string name="section_admin">Administration</string>
+
+    <string name="coming_soon">Coming soon</string>
+
+    <!-- Owner setup -->
+    <string name="setup_title">Set up your profile</string>
+    <string name="setup_subtitle">Create the main profile that manages everything on this device. Your data stays on this phone.</string>
+    <string name="setup_action">Create profile</string>
+    <string name="field_first_name">First name</string>
+    <string name="field_last_name">Last name</string>
+    <string name="field_username">Username</string>
+    <string name="field_name">Name</string>
+    <string name="field_role">Role</string>
+
+    <!-- Doses / actions -->
+    <string name="dose_taken">Taken</string>
+    <string name="dose_skipped">Skipped</string>
+    <string name="dose_forgotten">Forgotten</string>
+    <string name="dose_upcoming">Upcoming</string>
+    <string name="dose_cancelled">Cancelled</string>
+    <string name="dose_overdue">Overdue</string>
+    <string name="action_correct">Correct</string>
+    <string name="action_record_extra">Record extra dose</string>
+    <string name="action_snooze_10">Snooze 10 min</string>
+
+    <!-- Sections -->
+    <string name="section_add_medicine">Add medicine</string>
+    <string name="section_edit_medicine">Edit medicine</string>
+    <string name="section_add_schedule">Add schedule</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_add_profile">Add profile</string>
+
+    <string name="empty_no_doses">No doses for this day.</string>
+    <string name="empty_no_medicines">No medicines yet. Tap + to add one.</string>
+    <string name="empty_no_inventory">No inventory tracked yet.</string>
+    <string name="empty_no_notifications">No notifications.</string>
+
+    <!-- Security & data -->
+    <string name="action_change_password">Change password</string>
+    <string name="action_backup">Export backup</string>
+    <string name="action_restore">Restore from backup</string>
+    <string name="action_switch_profile">Switch profile</string>
+    <string name="field_current_password">Current password</string>
+    <string name="field_new_password">New password</string>
+
+    <string name="disclaimer_short">Medicare is a personal tracking tool, not medical advice. Always follow your medication leaflet and consult a pharmacist or doctor.</string>
+</resources>

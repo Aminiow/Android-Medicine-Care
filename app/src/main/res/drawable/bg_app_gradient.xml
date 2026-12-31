@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Window background: a soft aurora gradient. Ambient orbs are layered on top
+     by the root layout of each screen (see bg_orb_*). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="@color/grad_bg_1"
+                android:centerColor="@color/grad_bg_2"
+                android:endColor="@color/grad_bg_3" />
+        </shape>
+    </item>
+</layer-list>

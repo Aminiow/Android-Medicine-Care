@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Small-size variant: single flat teal capsule + bold white pulse, no two-tone, for <=32px -->
+  <rect x="150" y="80" width="212" height="352" rx="106" ry="106" fill="#0E9F8F"/>
+  <path d="M180,256 L210,256 L228,222 L252,290 L274,222 L294,256 L332,256"
+        fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
